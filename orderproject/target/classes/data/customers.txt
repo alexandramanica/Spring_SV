@@ -1,0 +1,6 @@
+Ana;ana@test.com
+Mihai;mihai@test.com
+Ioana;ioana@test.com
+Vlad;vlad@test.com
+Daria;daria@test.com
+
